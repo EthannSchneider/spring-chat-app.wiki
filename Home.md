@@ -1,0 +1,1 @@
+Here will be the home page of the spring chat app wiki !
