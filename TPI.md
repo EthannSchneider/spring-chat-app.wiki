@@ -1,4 +1,4 @@
-# Analyse préliminaire
+# Analyse préliminaire
 ## Introduction
 
 Ce chapitre présente une introduction à une application développée avec Spring Boot en Java et Angular comme langage de frontend. L'objectif de ce projet est de créer une application de chat en ligne, offrant aux utilisateurs la possibilité de s'enregistrer, de se connecter, d'ajouter des amis, d'envoyer des messages et de créer des groupes de communication.
